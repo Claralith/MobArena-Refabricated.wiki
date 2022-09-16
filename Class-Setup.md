@@ -15,6 +15,6 @@ LINE 1: [arena]
 
 LINE 2: *name*
 
-Now you should be able to select a class in the lobby before entering the arena.
+Now you should be able to select a class by right clicking any of the class signs in the lobby before entering the arena.
 
 **NOTE: Class names are case sensitive! *"Archer"* is not the same as *"archer"*.**

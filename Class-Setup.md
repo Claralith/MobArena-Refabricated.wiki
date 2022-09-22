@@ -1,7 +1,7 @@
 Classes are important for gameplay variety in this mod. You can use almost any weapon, armour or item that you want, including ones from other mods. If you want to have a gunner class, you can!
 
 To set up a class, you equip the items you want to use and then run the command below:
-* /ma setclass *name*
+* /ma set class *name*
 
 where name is your desired class name such as warrior or archer. 
 

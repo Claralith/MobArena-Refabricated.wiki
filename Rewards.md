@@ -16,9 +16,9 @@ The amount of the item you're holding matters when adding rewards. If you had he
 Currently the only way to remove a reward, is to remove all rewards for a wave in an arena.
 It's easier to show how to do this with some examples: 
 
-`/ma rewards wave delete 5 FireArena`
+`/ma rewards delete 5 FireArena`
 
-`/ma rewards wave delete 3 Rome`
+`/ma rewards delete 3 Rome`
 
 Any players playing in _FireArena_ will no longer receive rewards for every 5th wave unless new ones are added. Players in the arena _Rome_ will no longer receive rewards for every 3rd wave.
 
